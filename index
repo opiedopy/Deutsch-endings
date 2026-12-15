@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DEUTSCH GRAMMATIK — QUICK DECISION REFERENCE</title>
+<style>
+/* Reset and dark-mode base palette */
+*, *::before, *::after {
+box-sizing: border-box;
+}
+
+html, body {
+margin: 0;
+padding: 0;
+background-color: #0d1117;
+color: #f0f6fc;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+font-size: 12px;
+line-height: 1.2;
+-webkit-text-size-adjust: 100%;
+-webkit-tap-highlight-color: transparent;
+}
+
+/* Full-width compact container for iPhone edge-to-edge readability */
+.page {
+width: 100%;
+max-width: 640px;
+margin: 0 auto;
+padding: 6px;
+}
+
+/* Top Minimal Navigation Bar */
+.top-nav {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 4px;
+margin-bottom: 6px;
+background-color: #161b22;
+border: 1px solid #30363d;
+border-radius: 8px;
+padding: 4px;
+}
+
+.nav-group {
+display: flex;
+align-items: center;
+gap: 4px;
+width: 100%;
+}
+
+.nav-btn {
+flex: 1;
+appearance: none;
+border: 1px solid #30363d;
+background-color: #1f242c;
+color: #c9d1d9;
+font-family: inherit;
+font-size: 12px;
+font-weight: 700;
+letter-spacing: 0.02em;
+padding: 7px 6px;
+border-radius: 6px;
+text-align: center;
+cursor: pointer;
+user-select: none;
+transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.nav-btn:active {
+transform: scale(0.98);
+}
+
+.nav-btn.active {
+background-color: #1f6feb;
+border-color: #388bfd;
+color: #ffffff;
+}
+
+.nav-btn.home-return {
+flex: 0 0 auto;
+background-color: #21262d;
+border-color: #388bfd;
+color: #79c0ff;
+padding: 7px 10px;
+}
+
+.nav-btn.home-return:active {
+background-color: #1f6feb;
+color: #ffffff;
+}
+
+/* View Visibility */
+.view {
+display: none;
+}
+
+.view.active {
+display: block;
+}
+
+/* Individual section blocks */
+.case-block {
+margin-bottom: 8px;
+}
+
+.case-block:last-child {
+margin-bottom: 0;
+}
+
+.case-title {
+margin: 0 0 3px 2px;
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 0.06em;
+text-transform: uppercase;
+color: #8b949e;
+line-height: 1.1;
+}
+
+/* Table container */
+.table-card {
+width: 100%;
+background-color: #161b22;
+border: 1px solid #30363d;
+border-radius: 8px;
+overflow: hidden;
+}
+
+table {
+width: 100%;
+border-collapse: collapse;
+table-layout: fixed;
+}
+
+thead th {
+background-color: #1f242c;
+color: #c9d1d9;
+font-size: 11px;
+font-weight: 700;
+line-height: 1.15;
+text-align: center;
+padding: 4px 2px;
+border-bottom: 1px solid #30363d;
+border-right: 1px solid #30363d;
+}
+
+thead th:first-child {
+width: 34px;
+text-align: left;
+padding-left: 6px;
+}
+
+thead th:last-child {
+border-right: none;
+}
+
+tbody td {
+padding: 4px 2px;
+font-size: 12px;
+line-height: 1.15;
+text-align: center;
+border-bottom: 1px solid #30363d;
+border-right: 1px solid #30363d;
+vertical-align: middle;
+word-break: break-word;
+}
+
+tbody td:last-child {
+border-right: none;
+}
+
+tbody tr:last-child td {
+border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+background-color: #1c2128;
+}
+
+/* Left label column */
+td.row-label {
+width: 34px;
+font-size: 11px;
+font-weight: 800;
+color: #8b949e;
+text-align: left;
+padding-left: 6px;
+}
+
+/* Wider first column for Possessives & Reflexive tables */
+table.wide-label thead th:first-child,
+table.wide-label td.row-label {
+width: 58px;
+}
+
+table.pers-table thead th:first-child,
+table.pers-table td.row-label {
+width: 44px;
+}
+
+table.pos-table thead th,
+table.pos-table tbody td {
+font-size: 11px;
+padding: 4px 1px;
+}
+
+table.pos-table thead th:first-child,
+table.pos-table td.row-label {
+width: 54px;
+padding-left: 4px;
+font-size: 10.5px;
+}
+
+/* Subtle color coding by role */
+td.c-def, th.h-def {
+font-weight: 700;
+color: #ffd33d;
+}
+
+td.c-adj1, th.h-adj1 {
+font-weight: 700;
+color: #79c0ff;
+}
+
+td.c-indef, th.h-indef {
+font-weight: 700;
+color: #56d364;
+}
+
+td.c-adj2, th.h-adj2 {
+font-weight: 700;
+color: #a5d6ff;
+}
+
+td.c-adj3, th.h-adj3 {
+font-weight: 700;
+color: #d2a8ff;
+}
+
+/* Highlight reflexive differences (mich/mir, dich/dir) */
+tr.ref-diff td.c-indef,
+tr.ref-diff td.c-def {
+background-color: rgba(56, 139, 253, 0.12);
+}
+
+/* ===================================================================== */
+/* PAGE 4 (SEN): TOUCH-SCROLL SENTENCE BUILDER */
+/* ===================================================================== */
+.sen-wrap {
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.wheels-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 6px;
+}
+
+.wheel-slot {
+background-color: #161b22;
+border: 1px solid #30363d;
+border-radius: 10px;
+overflow: hidden;
+display: flex;
+flex-direction: column;
+}
+
+.wheel-num {
+font-size: 10px;
+font-weight: 800;
+text-align: center;
+color: #8b949e;
+background-color: #1f242c;
+padding: 3px 0;
+border-bottom: 1px solid #30363d;
+letter-spacing: 0.04em;
+}
+
+.wheel-viewport {
+position: relative;
+height: 108px;
+overflow: hidden;
+}
+
+/* Center selection highlight band inside each touch-scroll wheel */
+.wheel-highlight {
+position: absolute;
+left: 3px;
+right: 3px;
+top: 36px;
+height: 36px;
+background-color: rgba(31, 111, 235, 0.22);
+border-top: 1px solid #388bfd;
+border-bottom: 1px solid #388bfd;
+border-radius: 5px;
+pointer-events: none;
+z-index: 2;
+}
+
+/* Top and bottom fade masks for drum-wheel depth */
+.wheel-viewport::before,
+.wheel-viewport::after {
+content: "";
+position: absolute;
+left: 0;
+right: 0;
+height: 30px;
+pointer-events: none;
+z-index: 3;
+}
+
+.wheel-viewport::before {
+top: 0;
+background: linear-gradient(to bottom, rgba(22, 27, 34, 0.92), rgba(22, 27, 34, 0));
+}
+
+.wheel-viewport::after {
+bottom: 0;
+background: linear-gradient(to top, rgba(22, 27, 34, 0.92), rgba(22, 27, 34, 0));
+}
+
+.wheel-scroller {
+height: 108px;
+overflow-y: scroll;
+scroll-snap-type: y mandatory;
+-webkit-overflow-scrolling: touch;
+scrollbar-width: none;
+padding: 36px 0;
+position: relative;
+z-index: 1;
+}
+
+.wheel-scroller::-webkit-scrollbar {
+display: none;
+}
+
+.wheel-item {
+height: 36px;
+display: flex;
+align-items: center;
+justify-content: center;
+scroll-snap-align: center;
+font-size: 13px;
+font-weight: 600;
+color: #8b949e;
+cursor: pointer;
+user-select: none;
+padding: 0 2px;
+text-align: center;
+transition: color 0.1s ease, transform 0.1s ease;
+}
+
+.wheel-item.selected {
+color: #ffffff;
+font-weight: 800;
+font-size: 14px;
+}
+
+/* Written-out German sentence display */
+.sentence-box {
+background-color: #161b22;
+border: 1px solid #30363d;
+border-radius: 10px;
+padding: 12px 10px;
+font-size: 16px;
+font-weight: 700;
+line-height: 1.45;
+color: #f0f6fc;
+text-align: center;
+min-height: 54px;
+display: flex;
+align-items: center;
+justify-content: center;
+word-break: break-word;
+}
+
+/* Submit button */
+.submit-btn {
+width: 100%;
+appearance: none;
+border: 1px solid #388bfd;
+background-color: #1f6feb;
+color: #ffffff;
+font-family: inherit;
+font-size: 15px;
+font-weight: 800;
+letter-spacing: 0.03em;
+padding: 12px;
+border-radius: 10px;
+cursor: pointer;
+user-select: none;
+transition: background-color 0.12s ease, transform 0.08s ease;
+}
+
+.submit-btn:active {
+transform: scale(0.99);
+background-color: #1a5cc7;
+}
+
+/* Result banner: STRICTLY Green (Ja) or Red (Nein) + Go again? */
+.result-box {
+display: none;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 10px;
+border-radius: 12px;
+padding: 16px 12px;
+text-align: center;
+}
+
+.result-box.show {
+display: flex;
+}
+
+.result-box.green {
+background-color: #133922;
+border: 2px solid #2ea043;
+color: #56d364;
+}
+
+.result-box.red {
+background-color: #421418;
+border: 2px solid #f85149;
+color: #ff7b72;
+}
+
+.result-box.green .result-subtext {
+display: none;
+}
+
+.result-word {
+font-size: 28px;
+font-weight: 900;
+letter-spacing: 0.04em;
+line-height: 1;
+}
+
+.result-subtext {
+font-size: 14px;
+font-weight: 700;
+color: #f0f6fc;
+line-height: 1.25;
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<!-- Top Navigation Bar (Dynamically renders 4 tabs on Home; Return to Home + tabs on subpages) -->
+<nav class="top-nav" aria-label="Grammar sections">
+<div class="nav-group" id="navContainer"></div>
+</nav>
+
+<!-- ===================================================================== -->
+<!-- HOME VIEW: 4 COMPACT CASE & ADJECTIVE ENDING TABLES -->
+<!-- ===================================================================== -->
+<div id="view-home" class="view active">
+
+<!-- 1. NOMINATIV -->
+<section class="case-block">
+<h2 class="case-title">NOMINATIV</h2>
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Def</th>
+<th>Adj I</th>
+<th>Indef</th>
+<th>Adj II</th>
+<th>Adj III</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">M</td>
+<td class="c-def">der</td>
+<td class="c-adj1">-e</td>
+<td class="c-indef">ein</td>
+<td class="c-adj2">-r</td>
+<td class="c-adj3">-r</td>
+</tr>
+<tr>
+<td class="row-label">F</td>
+<td class="c-def">die</td>
+<td class="c-adj1">-e</td>
+<td class="c-indef">eine</td>
+<td class="c-adj2">-e</td>
+<td class="c-adj3">-e</td>
+</tr>
+<tr>
+<td class="row-label">N</td>
+<td class="c-def">das</td>
+<td class="c-adj1">-e</td>
+<td class="c-indef">ein</td>
+<td class="c-adj2">-s</td>
+<td class="c-adj3">-s</td>
+</tr>
+<tr>
+<td class="row-label">Pl</td>
+<td class="c-def">die</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">-e</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-e</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- 2. AKKUSATIV -->
+<section class="case-block">
+<h2 class="case-title">AKKUSATIV</h2>
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Def</th>
+<th>Adj I</th>
+<th>Indef</th>
+<th>Adj II</th>
+<th>Adj III</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">M</td>
+<td class="c-def">den</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">einen</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">F</td>
+<td class="c-def">die</td>
+<td class="c-adj1">-e</td>
+<td class="c-indef">eine</td>
+<td class="c-adj2">-e</td>
+<td class="c-adj3">-e</td>
+</tr>
+<tr>
+<td class="row-label">N</td>
+<td class="c-def">das</td>
+<td class="c-adj1">-e</td>
+<td class="c-indef">ein</td>
+<td class="c-adj2">-s</td>
+<td class="c-adj3">-s</td>
+</tr>
+<tr>
+<td class="row-label">Pl</td>
+<td class="c-def">die</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">-e</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-e</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- 3. DATIV -->
+<section class="case-block">
+<h2 class="case-title">DATIV</h2>
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Def</th>
+<th>Adj I</th>
+<th>Indef</th>
+<th>Adj II</th>
+<th>Adj III</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">M</td>
+<td class="c-def">dem</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">einem</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">F</td>
+<td class="c-def">der</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">einer</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">N</td>
+<td class="c-def">dem</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">einem</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">Pl</td>
+<td class="c-def">den</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">-n</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<!-- 4. GENITIV -->
+<section class="case-block">
+<h2 class="case-title">GENITIV</h2>
+<div class="table-card">
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Def</th>
+<th>Adj I</th>
+<th>Indef</th>
+<th>Adj II</th>
+<th>Adj III</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">M</td>
+<td class="c-def">des</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">eines</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">F</td>
+<td class="c-def">der</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">einer</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">N</td>
+<td class="c-def">des</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">eines</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+<tr>
+<td class="row-label">Pl</td>
+<td class="c-def">der</td>
+<td class="c-adj1">-n</td>
+<td class="c-indef">-r</td>
+<td class="c-adj2">-n</td>
+<td class="c-adj3">-n</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+
+</div>
+
+<!-- ===================================================================== -->
+<!-- PERS VIEW: PERSONAL PRONOUNS (NO EXAMPLES, NO TOGGLES) -->
+<!-- ===================================================================== -->
+<div id="view-pers" class="view">
+<section class="case-block">
+<h2 class="case-title">PERSONAL PRONOUNS</h2>
+<div class="table-card">
+<table class="pers-table">
+<thead>
+<tr>
+<th></th>
+<th class="h-def">NOM</th>
+<th class="h-indef">AKK</th>
+<th class="h-adj1">DAT</th>
+<th class="h-adj3">GEN</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">1 sg</td>
+<td class="c-def">ich</td>
+<td class="c-indef">mich</td>
+<td class="c-adj1">mir</td>
+<td class="c-adj3">meiner</td>
+</tr>
+<tr>
+<td class="row-label">2 sg</td>
+<td class="c-def">du</td>
+<td class="c-indef">dich</td>
+<td class="c-adj1">dir</td>
+<td class="c-adj3">deiner</td>
+</tr>
+<tr>
+<td class="row-label">3 m</td>
+<td class="c-def">er</td>
+<td class="c-indef">ihn</td>
+<td class="c-adj1">ihm</td>
+<td class="c-adj3">seiner</td>
+</tr>
+<tr>
+<td class="row-label">3 f</td>
+<td class="c-def">sie</td>
+<td class="c-indef">sie</td>
+<td class="c-adj1">ihr</td>
+<td class="c-adj3">ihrer</td>
+</tr>
+<tr>
+<td class="row-label">3 n</td>
+<td class="c-def">es</td>
+<td class="c-indef">es</td>
+<td class="c-adj1">ihm</td>
+<td class="c-adj3">seiner</td>
+</tr>
+<tr>
+<td class="row-label">1 pl</td>
+<td class="c-def">wir</td>
+<td class="c-indef">uns</td>
+<td class="c-adj1">uns</td>
+<td class="c-adj3">unser</td>
+</tr>
+<tr>
+<td class="row-label">2 pl</td>
+<td class="c-def">ihr</td>
+<td class="c-indef">euch</td>
+<td class="c-adj1">euch</td>
+<td class="c-adj3">euer</td>
+</tr>
+<tr>
+<td class="row-label">3 pl</td>
+<td class="c-def">sie</td>
+<td class="c-indef">sie</td>
+<td class="c-adj1">ihnen</td>
+<td class="c-adj3">ihrer</td>
+</tr>
+<tr>
+<td class="row-label">Form</td>
+<td class="c-def">Sie</td>
+<td class="c-indef">Sie</td>
+<td class="c-adj1">Ihnen</td>
+<td class="c-adj3">Ihrer</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<!-- ===================================================================== -->
+<!-- POS VIEW: POSSESSIVE PRONOUNS / DETERMINERS (NO EXAMPLES, NO TOGGLES) -->
+<!-- ===================================================================== -->
+<div id="view-pos" class="view">
+<section class="case-block">
+<h2 class="case-title">POSSESSIVE PRONOUNS</h2>
+<div class="table-card">
+<table class="pos-table">
+<thead>
+<tr>
+<th></th>
+<th>ich</th>
+<th>du</th>
+<th>er/es</th>
+<th>sie</th>
+<th>wir</th>
+<th>ihr</th>
+<th>sie/Sie</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="row-label">NOM m/n</td>
+<td class="c-def">mein</td>
+<td class="c-def">dein</td>
+<td class="c-def">sein</td>
+<td class="c-def">ihr</td>
+<td class="c-def">unser</td>
+<td class="c-def">euer</td>
+<td class="c-def">ihr/Ihr</td>
+</tr>
+<tr>
+<td class="row-label">NOM f/pl</td>
+<td class="c-def">meine</td>
+<td class="c-def">deine</td>
+<td class="c-def">seine</td>
+<td class="c-def">ihre</td>
+<td class="c-def">unsere</td>
+<td class="c-def">eure</td>
+<td class="c-def">ihre/Ihre</td>
+</tr>
+<tr>
+<td class="row-label">AKK m</td>
+<td class="c-indef">meinen</td>
+<td class="c-indef">deinen</td>
+<td class="c-indef">seinen</td>
+<td class="c-indef">ihren</td>
+<td class="c-indef">unseren</td>
+<td class="c-indef">euren</td>
+<td class="c-indef">ihren/Ihren</td>
+</tr>
+<tr>
+<td class="row-label">AKK n</td>
+<td class="c-indef">mein</td>
+<td class="c-indef">dein</td>
+<td class="c-indef">sein</td>
+<td class="c-indef">ihr</td>
+<td class="c-indef">unser</td>
+<td class="c-indef">euer</td>
+<td class="c-indef">ihr/Ihr</td>
+</tr>
+<tr>
+<td class="row-label">AKK f/pl</td>
+<td class="c-indef">meine</td>
+<td class="c-indef">deine</td>
+<td class="c-indef">seine</td>
+<td class="c-indef">ihre</td>
+<td class="c-indef">unsere</td>
+<td class="c-indef">eure</td>
+<td class="c-indef">ihre/Ihre</td>
+</tr>
+<tr>
+<td class="row-label">DAT m/n</td>
+<td class="c-adj1">meinem</td>
+<td class="c-adj1">deinem</td>
+<td class="c-adj1">seinem</td>
+<td class="c-adj1">ihrem</td>
+<td class="c-adj1">unserem</td>
+<td class="c-adj1">eurem</td>
+<td class="c-adj1">ihrem/Ihrem</td>
+</tr>
+<tr>
+<td class="row-label">DAT f</td>
+<td class="c-adj1">meiner</td>
+<td class="c-adj1">deiner</td>
+<td class="c-adj1">seiner</td>
+<td class="c-adj1">ihrer</td>
+<td class="c-adj1">unserer</td>
+<td class="c-adj1">eurer</td>
+<td class="c-adj1">ihrer/Ihrer</td>
+</tr>
+<tr>
+<td class="row-label">DAT pl</td>
+<td class="c-adj1">meinen</td>
+<td class="c-adj1">deinen</td>
+<td class="c-adj1">seinen</td>
+<td class="c-adj1">ihren</td>
+<td class="c-adj1">unseren</td>
+<td class="c-adj1">euren</td>
+<td class="c-adj1">ihren/Ihren</td>
+</tr>
+<tr>
+<td class="row-label">GEN m/n</td>
+<td class="c-adj3">meines</td>
+<td class="c-adj3">deines</td>
+<td class="c-adj3">seines</td>
+<td class="c-adj3">ihres</td>
+<td class="c-adj3">unseres</td>
+<td class="c-adj3">eures</td>
+<td class="c-adj3">ihres/Ihres</td>
+</tr>
+<tr>
+<td class="row-label">GEN f/pl</td>
+<td class="c-adj3">meiner</td>
+<td class="c-adj3">deiner</td>
+<td class="c-adj3">seiner</td>
+<td class="c-adj3">ihrer</td>
+<td class="c-adj3">unserer</td>
+<td class="c-adj3">eurer</td>
+<td class="c-adj3">ihrer/Ihrer</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<!-- ===================================================================== -->
+<!-- REF VIEW: REFLEXIVE PRONOUNS (NO EXAMPLES, NO TOGGLES) -->
+<!-- ===================================================================== -->
+<div id="view-ref" class="view">
+<section class="case-block">
+<h2 class="case-title">REFLEXIVE PRONOUNS</h2>
+<div class="table-card">
+<table class="wide-label">
+<thead>
+<tr>
+<th></th>
+<th class="h-indef">AKK</th>
+<th class="h-adj1">DAT</th>
+</tr>
+</thead>
+<tbody>
+<tr class="ref-diff">
+<td class="row-label">ich</td>
+<td class="c-indef">mich</td>
+<td class="c-adj1">mir</td>
+</tr>
+<tr class="ref-diff">
+<td class="row-label">du</td>
+<td class="c-indef">dich</td>
+<td class="c-adj1">dir</td>
+</tr>
+<tr>
+<td class="row-label">er/sie/es</td>
+<td class="c-indef">sich</td>
+<td class="c-adj1">sich</td>
+</tr>
+<tr>
+<td class="row-label">wir</td>
+<td class="c-indef">uns</td>
+<td class="c-adj1">uns</td>
+</tr>
+<tr>
+<td class="row-label">ihr</td>
+<td class="c-indef">euch</td>
+<td class="c-adj1">euch</td>
+</tr>
+<tr>
+<td class="row-label">sie/Sie</td>
+<td class="c-indef">sich</td>
+<td class="c-adj1">sich</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+
+<!-- ===================================================================== -->
+<!-- SEN VIEW: 8 TOUCH-SCROLL WHEELS + SUBMIT + JA/NEIN RESULT -->
+<!-- ===================================================================== -->
+<div id="view-sen" class="view">
+<div class="sen-wrap">
+<div class="wheels-grid" id="wheelsGrid"></div>
+
+<div class="sentence-box" id="sentencePreview" aria-live="polite"></div>
+
+<button type="button" class="submit-btn" id="submitSenBtn">Submit</button>
+
+<div class="result-box" id="resultBox" role="status" aria-live="assertive">
+<div class="result-word" id="resultWord"></div>
+<div class="result-subtext">Change your words and Submit</div>
+</div>
+</div>
+</div>
+
+</main>
+
+<script>
+(function () {
+var VALID_VIEWS = ['home', 'pers', 'pos', 'ref', 'sen'];
+var SUB_TABS = ['pers', 'pos', 'ref', 'sen'];
+var navContainer = document.getElementById('navContainer');
+
+function renderNav(currentView) {
+navContainer.innerHTML = '';
+
+// On subpages, show "return to home" first; on home, show only the 4 choices
+if (currentView !== 'home') {
+var homeBtn = document.createElement('button');
+homeBtn.type = 'button';
+homeBtn.className = 'nav-btn home-return';
+homeBtn.textContent = 'return to home';
+homeBtn.addEventListener('click', function () {
+showView('home');
+});
+navContainer.appendChild(homeBtn);
+}
+
+SUB_TABS.forEach(function (tab) {
+var btn = document.createElement('button');
+btn.type = 'button';
+btn.className = 'nav-btn' + (currentView === tab ? ' active' : '');
+btn.textContent = tab;
+btn.addEventListener('click', function () {
+showView(tab);
+});
+navContainer.appendChild(btn);
+});
+}
+
+function showView(viewName) {
+if (VALID_VIEWS.indexOf(viewName) === -1) {
+viewName = 'home';
+}
+
+VALID_VIEWS.forEach(function (v) {
+var el = document.getElementById('view-' + v);
+if (el) {
+if (v === viewName) {
+el.classList.add('active');
+} else {
+el.classList.remove('active');
+}
+}
+});
+
+renderNav(viewName);
+window.scrollTo(0, 0);
+
+if (viewName === 'sen') {
+syncAllWheels();
+}
+}
+
+/* =================================================================== */
+/* PAGE 4 (SEN): 8 TOUCH-SCROLL WHEELS & STRICT GRAMMAR CHECKER */
+/* =================================================================== */
+var BLANKS = [
+['Der', 'Die', 'Das', 'Ein', 'Eine', 'Keine', 'Meine', 'mein', 'kein'],
+['große', 'großen', 'großer', 'großes'],
+['rote', 'roten', 'roter', 'rotes'],
+['Hund', 'Katze', 'Bücher', 'Hunde', 'Katzen', 'Buch'],
+['hat', 'haben', 'ist', 'sein'],
+['klein', 'kleine', 'kleiner', 'kleines', 'kleinen'],
+['weiß', 'weiße', 'weißen', 'weißer', 'weißes'],
+['Ohren', 'Fell', 'Kopf']
+];
+
+var selectedIndices = [0, 0, 0, 0, 0, 0, 0, 0];
+var scrollers = [];
+var ITEM_HEIGHT = 36;
+
+var wheelsGrid = document.getElementById('wheelsGrid');
+var sentencePreview = document.getElementById('sentencePreview');
+var submitSenBtn = document.getElementById('submitSenBtn');
+var resultBox = document.getElementById('resultBox');
+var resultWord = document.getElementById('resultWord');
+
+function updateSentencePreview() {
+var words = selectedIndices.map(function (idx, blankIdx) {
+return BLANKS[blankIdx][idx];
+});
+sentencePreview.textContent = words.join(' ') + '.';
+}
+
+function hideResult() {
+resultBox.classList.remove('show', 'green', 'red');
+resultWord.textContent = '';
+}
+
+function highlightWheelItem(blankIdx, itemIdx) {
+var scroller = scrollers[blankIdx];
+if (!scroller) return;
+var items = scroller.querySelectorAll('.wheel-item');
+for (var i = 0; i < items.length; i++) {
+if (i === itemIdx) {
+items[i].classList.add('selected');
+} else {
+items[i].classList.remove('selected');
+}
+}
+}
+
+function syncAllWheels() {
+scrollers.forEach(function (scroller, blankIdx) {
+if (scroller) {
+scroller.scrollTop = selectedIndices[blankIdx] * ITEM_HEIGHT;
+highlightWheelItem(blankIdx, selectedIndices[blankIdx]);
+}
+});
+}
+
+function buildWheels() {
+wheelsGrid.innerHTML = '';
+scrollers = [];
+
+BLANKS.forEach(function (choices, blankIdx) {
+var slot = document.createElement('div');
+slot.className = 'wheel-slot';
+
+var label = document.createElement('div');
+label.className = 'wheel-num';
+label.textContent = String(blankIdx + 1);
+slot.appendChild(label);
+
+var viewport = document.createElement('div');
+viewport.className = 'wheel-viewport';
+
+var highlight = document.createElement('div');
+highlight.className = 'wheel-highlight';
+viewport.appendChild(highlight);
+
+var scroller = document.createElement('div');
+scroller.className = 'wheel-scroller';
+scroller.setAttribute('aria-label', 'Blank ' + (blankIdx + 1));
+
+choices.forEach(function (word, itemIdx) {
+var item = document.createElement('div');
+item.className = 'wheel-item' + (itemIdx === 0 ? ' selected' : '');
+item.textContent = word;
+
+item.addEventListener('click', function () {
+selectedIndices[blankIdx] = itemIdx;
+scroller.scrollTo({
+top: itemIdx * ITEM_HEIGHT,
+behavior: 'smooth'
+});
+highlightWheelItem(blankIdx, itemIdx);
+updateSentencePreview();
+hideResult();
+});
+
+scroller.appendChild(item);
+});
+
+scroller.addEventListener('scroll', function () {
+var rawIdx = Math.round(scroller.scrollTop / ITEM_HEIGHT);
+var clampedIdx = Math.max(0, Math.min(choices.length - 1, rawIdx));
+if (selectedIndices[blankIdx] !== clampedIdx) {
+selectedIndices[blankIdx] = clampedIdx;
+highlightWheelItem(blankIdx, clampedIdx);
+updateSentencePreview();
+hideResult();
+}
+}, { passive: true });
+
+viewport.appendChild(scroller);
+slot.appendChild(viewport);
+wheelsGrid.appendChild(slot);
+scrollers.push(scroller);
+});
+
+updateSentencePreview();
+}
+
+/* Strict German grammar validation for all 8 blanks */
+function isSentenceValid(w) {
+var b1 = w[0]; // Article / determiner
+var b2 = w[1]; // Adj 1 (groß-)
+var b3 = w[2]; // Adj 2 (rot-)
+var b4 = w[3]; // Subject noun
+var b5 = w[4]; // Verb
+var b6 = w[5]; // Object Adj 1 (klein-)
+var b7 = w[6]; // Object Adj 2 (weiß-)
+var b8 = w[7]; // Object noun
+
+// 1. Subject Noun metadata (Nominativ)
+var subjMap = {
+'Hund': { gender: 'M', plural: false },
+'Katze': { gender: 'F', plural: false },
+'Buch': { gender: 'N', plural: false },
+'Hunde': { gender: 'Pl', plural: true },
+'Katzen': { gender: 'Pl', plural: true },
+'Bücher': { gender: 'Pl', plural: true }
+};
+var subj = subjMap[b4];
+if (!subj) return false;
+
+// 2. Determine required Nominativ adjective ending from Blank 1 + Subject
+var expectedSubjEnding = null;
+
+if (subj.gender === 'M') {
+if (b1 === 'Der') {
+expectedSubjEnding = 'e';
+} else if (b1 === 'Ein' || b1 === 'mein' || b1 === 'kein') {
+expectedSubjEnding = 'er';
+} else {
+return false;
+}
+} else if (subj.gender === 'F') {
+if (b1 === 'Die' || b1 === 'Eine' || b1 === 'Keine' || b1 === 'Meine') {
+expectedSubjEnding = 'e';
+} else {
+return false;
+}
+} else if (subj.gender === 'N') {
+if (b1 === 'Das') {
+expectedSubjEnding = 'e';
+} else if (b1 === 'Ein' || b1 === 'mein' || b1 === 'kein') {
+expectedSubjEnding = 'es';
+} else {
+return false;
+}
+} else if (subj.gender === 'Pl') {
+if (b1 === 'Die' || b1 === 'Keine' || b1 === 'Meine') {
+expectedSubjEnding = 'en';
+} else {
+return false;
+}
+}
+
+// Check Blank 2 and Blank 3 endings match expectedSubjEnding
+var adj2Map = {
+'große': 'e',
+'großen': 'en',
+'großer': 'er',
+'großes': 'es'
+};
+var adj3Map = {
+'rote': 'e',
+'roten': 'en',
+'roter': 'er',
+'rotes': 'es'
+};
+
+if (adj2Map[b2] !== expectedSubjEnding) return false;
+if (adj3Map[b3] !== expectedSubjEnding) return false;
+
+// 3. Verb agreement with Subject & transitive Akkusativ object
+// ('ist' and 'sein' cannot take an Akkusativ direct object like Ohren/Fell/Kopf)
+if (subj.plural) {
+if (b5 !== 'haben') return false;
+} else {
+if (b5 !== 'hat') return false;
+}
+
+// 4. Object NP (Blanks 6-8, Akkusativ without article -> strong endings Adj III)
+// Ohren (Pl Akk no-art -> -e), Fell (N Sg Akk no-art -> -es), Kopf (M Sg Akk no-art -> -en)
+var objEndingMap = {
+'Ohren': 'e',
+'Fell': 'es',
+'Kopf': 'en'
+};
+var expectedObjEnding = objEndingMap[b8];
+if (!expectedObjEnding) return false;
+
+var adj6Map = {
+'klein': '',
+'kleine': 'e',
+'kleiner': 'er',
+'kleines': 'es',
+'kleinen': 'en'
+};
+var adj7Map = {
+'weiß': '',
+'weiße': 'e',
+'weißen': 'en',
+'weißer': 'er',
+'weißes': 'es'
+};
+
+if (adj6Map[b6] !== expectedObjEnding) return false;
+if (adj7Map[b7] !== expectedObjEnding) return false;
+
+return true;
+}
+
+submitSenBtn.addEventListener('click', function () {
+var words = selectedIndices.map(function (idx, blankIdx) {
+return BLANKS[blankIdx][idx];
+});
+
+var ok = isSentenceValid(words);
+resultBox.classList.remove('green', 'red');
+if (ok) {
+resultBox.classList.add('show', 'green');
+resultWord.textContent = 'Ja';
+} else {
+resultBox.classList.add('show', 'red');
+resultWord.textContent = 'Nein';
+}
+});
+
+// Initialize on load
+window.addEventListener('DOMContentLoaded', function () {
+buildWheels();
+showView('home');
+});
+})();
+</script>
+</body>
+</html>
