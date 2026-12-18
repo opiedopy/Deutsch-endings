@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DEUTSCH GRAMMATIK — QUICK DECISION REFERENCE</title>
+<style>
+/* Reset and dark-mode base palette - given after edits by gemini-12-17-2026-834pm*/
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d1117;
+  color: #f0f6fc;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.2;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Full-width compact container for iPhone edge-to-edge readability */
+.page {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 6px;
+}
+
+/* Top Minimal Navigation Bar */
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  margin-bottom: 6px;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.nav-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.nav-btn {
+  flex: 1;
+  appearance: none;
+  border: 1px solid #30363d;
+  background-color: #1f242c;
+  color: #c9d1d9;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 7px 6px;
+  border-radius: 6px;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.12s ease, border-color 0.12s ease, color 0.12s ease;
+}
+
+.nav-btn:active {
+  transform: scale(0.98);
+}
+
+.nav-btn.active {
+  background-color: #1f6feb;
+  border-color: #388bfd;
+  color: #ffffff;
+}
+
+.nav-btn.home-return {
+  flex: 0 0 auto;
+  background-color: #21262d;
+  border-color: #388bfd;
+  color: #79c0ff;
+  padding: 7px 10px;
+}
+
+.nav-btn.home-return:active {
+  background-color: #1f6feb;
+  color: #ffffff;
+}
+
+/* View Visibility */
+.view {
+  display: none;
+}
+
+.view.active {
+  display: block;
+}
+
+/* Individual section blocks */
+.case-block {
+  margin-bottom: 8px;
+}
+
+.case-block:last-child {
+  margin-bottom: 0;
+}
+
+.case-title {
+  margin: 0 0 3px 2px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #8b949e;
+  line-height: 1.1;
+}
+
+/* Table container */
+.table-card {
+  width: 100%;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+thead th {
+  background-color: #1f242c;
+  color: #c9d1d9;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  padding: 4px 2px;
+  border-bottom: 1px solid #30363d;
+  border-right: 1px solid #30363d;
+}
+
+thead th:first-child {
+  width: 34px;
+  text-align: left;
+  padding-left: 6px;
+}
+
+thead th:last-child {
+  border-right: none;
+}
+
+tbody td {
+  padding: 4px 2px;
+  font-size: 12px;
+  line-height: 1.15;
+  text-align: center;
+  border-bottom: 1px solid #30363d;
+  border-right: 1px solid #30363d;
+  vertical-align: middle;
+  word-break: break-word;
+}
+
+tbody td:last-child {
+  border-right: none;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #1c2128;
+}
+
+td.row-label {
+  width: 34px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #8b949e;
+  text-align: left;
+  padding-left: 6px;
+}
+
+table.wide-label thead th:first-child,
+table.wide-label td.row-label {
+  width: 58px;
+}
+
+table.pers-table thead th:first-child,
+table.pers-table td.row-label {
+  width: 44px;
+}
+
+table.pos-table thead th,
+table.pos-table tbody td {
+  font-size: 11px;
+  padding: 4px 1px;
+}
+
+table.pos-table thead th:first-child,
+table.pos-table td.row-label {
+  width: 54px;
+  padding-left: 4px;
+  font-size: 10.5px;
+}
+
+td.c-def, th.h-def { font-weight: 700; color: #ffd33d; }
+td.c-adj1, th.h-adj1 { font-weight: 700; color: #79c0ff; }
+td.c-indef, th.h-indef { font-weight: 700; color: #56d364; }
+td.c-adj2, th.h-adj2 { font-weight: 700; color: #a5d6ff; }
+td.c-adj3, th.h-adj3 { font-weight: 700; color: #d2a8ff; }
+
+tr.ref-diff td.c-indef,
+tr.ref-diff td.c-def {
+  background-color: rgba(56, 139, 253, 0.12);
+}
+
+/* ===================================================================== */
+/* PAGE 4 (TEST): WHEEL ENDINGS TEST (SUBMIT + JA/NEIN + LOCKED NEXT)    */
+/* ===================================================================== */
+.test-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.test-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #8b949e;
+  letter-spacing: 0.04em;
+}
+
+.test-bar .tag {
+  color: #79c0ff;
+}
+
+.test-prompt {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  padding: 14px 12px;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #f0f6fc;
+  text-align: center;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  word-break: break-word;
+}
+
+.test-slot {
+  display: inline-block;
+  padding: 0 6px;
+  margin: 0 2px;
+  border-bottom: 2px solid #388bfd;
+  color: #ffd33d;
+  font-weight: 800;
+}
+
+.wheel-slot {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.wheel-viewport {
+  position: relative;
+  height: 144px;
+  overflow: hidden;
+}
+
+.wheel-highlight {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 54px;
+  height: 36px;
+  background-color: rgba(31, 111, 235, 0.22);
+  border-top: 1px solid #388bfd;
+  border-bottom: 1px solid #388bfd;
+  border-radius: 6px;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.wheel-viewport::before,
+.wheel-viewport::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 48px;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.wheel-viewport::before {
+  top: 0;
+  background: linear-gradient(to bottom, rgba(22, 27, 34, 0.94), rgba(22, 27, 34, 0));
+}
+
+.wheel-viewport::after {
+  bottom: 0;
+  background: linear-gradient(to top, rgba(22, 27, 34, 0.94), rgba(22, 27, 34, 0));
+}
+
+.wheel-scroller {
+  height: 144px;
+  overflow-y: scroll;
+  scroll-snap-type: y mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding: 54px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.wheel-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.wheel-item {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  scroll-snap-align: center;
+  font-size: 15px;
+  font-weight: 600;
+  color: #8b949e;
+  cursor: pointer;
+  user-select: none;
+  padding: 0 8px;
+}
+
+.wheel-item.selected {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 17px;
+}
+
+.submit-btn {
+  width: 100%;
+  appearance: none;
+  border: 1px solid #388bfd;
+  background-color: #1f6feb;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.submit-btn:active {
+  background-color: #1a5cc7;
+}
+
+.verdict-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  border-radius: 12px;
+  border: 2px solid #30363d;
+  background-color: #161b22;
+  color: #8b949e;
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+}
+
+.verdict-box.ja {
+  background-color: #133922;
+  border-color: #2ea043;
+  color: #56d364;
+}
+
+.verdict-box.nein {
+  background-color: #421418;
+  border-color: #f85149;
+  color: #ff7b72;
+}
+
+.next-btn {
+  width: 100%;
+  appearance: none;
+  border: 1px solid #388bfd;
+  background-color: #1f6feb;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.next-btn:disabled {
+  background-color: #1f242c;
+  border-color: #30363d;
+  color: #6e7681;
+  cursor: not-allowed;
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+<nav class="top-nav" aria-label="Grammar sections">
+  <div class="nav-group" id="navContainer"></div>
+</nav>
+
+<!-- HOME VIEW -->
+<div id="view-home" class="view active">
+  <section class="case-block">
+    <h2 class="case-title">NOMINATIV</h2>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th></th><th>Def</th><th>Adj I</th><th>Indef</th><th>Adj II</th><th>Adj III</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">M</td><td class="c-def">der</td><td class="c-adj1">-e</td><td class="c-indef">ein</td><td class="c-adj2">-r</td><td class="c-adj3">-r</td></tr>
+          <tr><td class="row-label">F</td><td class="c-def">die</td><td class="c-adj1">-e</td><td class="c-indef">eine</td><td class="c-adj2">-e</td><td class="c-adj3">-e</td></tr>
+          <tr><td class="row-label">N</td><td class="c-def">das</td><td class="c-adj1">-e</td><td class="c-indef">ein</td><td class="c-adj2">-s</td><td class="c-adj3">-s</td></tr>
+          <tr><td class="row-label">Pl</td><td class="c-def">die</td><td class="c-adj1">-n</td><td class="c-indef">-e</td><td class="c-adj2">-n</td><td class="c-adj3">-e</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2 class="case-title">AKKUSATIV</h2>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th></th><th>Def</th><th>Adj I</th><th>Indef</th><th>Adj II</th><th>Adj III</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">M</td><td class="c-def">den</td><td class="c-adj1">-n</td><td class="c-indef">einen</td><td class="c-adj2">-n</td><td class="c-adj3">-n</td></tr>
+          <tr><td class="row-label">F</td><td class="c-def">die</td><td class="c-adj1">-e</td><td class="c-indef">eine</td><td class="c-adj2">-e</td><td class="c-adj3">-e</td></tr>
+          <tr><td class="row-label">N</td><td class="c-def">das</td><td class="c-adj1">-e</td><td class="c-indef">ein</td><td class="c-adj2">-s</td><td class="c-adj3">-s</td></tr>
+          <tr><td class="row-label">Pl</td><td class="c-def">die</td><td class="c-adj1">-n</td><td class="c-indef">-e</td><td class="c-adj2">-n</td><td class="c-adj3">-e</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2 class="case-title">DATIV</h2>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th></th><th>Def</th><th>Adj I</th><th>Indef</th><th>Adj II</th><th>Adj III</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">M</td><td class="c-def">dem</td><td class="c-adj1">-n</td><td class="c-indef">einem</td><td class="c-adj2">-n</td><td class="c-adj3">-em</td></tr>
+          <tr><td class="row-label">F</td><td class="c-def">der</td><td class="c-adj1">-n</td><td class="c-indef">einer</td><td class="c-adj2">-n</td><td class="c-adj3">-er</td></tr>
+          <tr><td class="row-label">N</td><td class="c-def">dem</td><td class="c-adj1">-n</td><td class="c-indef">einem</td><td class="c-adj2">-n</td><td class="c-adj3">-em</td></tr>
+          <tr><td class="row-label">Pl</td><td class="c-def">den</td><td class="c-adj1">-n</td><td class="c-indef">-n</td><td class="c-adj2">-n</td><td class="c-adj3">-en</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="case-block">
+    <h2 class="case-title">GENITIV</h2>
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr><th></th><th>Def</th><th>Adj I</th><th>Indef</th><th>Adj II</th><th>Adj III</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">M</td><td class="c-def">des</td><td class="c-adj1">-n</td><td class="c-indef">eines</td><td class="c-adj2">-n</td><td class="c-adj3">-en</td></tr>
+          <tr><td class="row-label">F</td><td class="c-def">der</td><td class="c-adj1">-n</td><td class="c-indef">einer</td><td class="c-adj2">-n</td><td class="c-adj3">-er</td></tr>
+          <tr><td class="row-label">N</td><td class="c-def">des</td><td class="c-adj1">-n</td><td class="c-indef">eines</td><td class="c-adj2">-n</td><td class="c-adj3">-en</td></tr>
+          <tr><td class="row-label">Pl</td><td class="c-def">der</td><td class="c-adj1">-n</td><td class="c-indef">-r</td><td class="c-adj2">-n</td><td class="c-adj3">-er</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<!-- PERS VIEW -->
+<div id="view-pers" class="view">
+  <section class="case-block">
+    <h2 class="case-title">PERSONAL PRONOUNS</h2>
+    <div class="table-card">
+      <table class="pers-table">
+        <thead>
+          <tr><th></th><th class="h-def">NOM</th><th class="h-indef">AKK</th><th class="h-adj1">DAT</th><th class="h-adj3">GEN</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">1 sg</td><td class="c-def">ich</td><td class="c-indef">mich</td><td class="c-adj1">mir</td><td class="c-adj3">meiner</td></tr>
+          <tr><td class="row-label">2 sg</td><td class="c-def">du</td><td class="c-indef">dich</td><td class="c-adj1">dir</td><td class="c-adj3">deiner</td></tr>
+          <tr><td class="row-label">3 m</td><td class="c-def">er</td><td class="c-indef">ihn</td><td class="c-adj1">ihm</td><td class="c-adj3">seiner</td></tr>
+          <tr><td class="row-label">3 f</td><td class="c-def">sie</td><td class="c-indef">sie</td><td class="c-adj1">ihr</td><td class="c-adj3">ihrer</td></tr>
+          <tr><td class="row-label">3 n</td><td class="c-def">es</td><td class="c-indef">es</td><td class="c-adj1">ihm</td><td class="c-adj3">seiner</td></tr>
+          <tr><td class="row-label">1 pl</td><td class="c-def">wir</td><td class="c-indef">uns</td><td class="c-adj1">uns</td><td class="c-adj3">unser</td></tr>
+          <tr><td class="row-label">2 pl</td><td class="c-def">ihr</td><td class="c-indef">euch</td><td class="c-adj1">euch</td><td class="c-adj3">euer</td></tr>
+          <tr><td class="row-label">3 pl</td><td class="c-def">sie</td><td class="c-indef">sie</td><td class="c-adj1">ihnen</td><td class="c-adj3">ihrer</td></tr>
+          <tr><td class="row-label">Form</td><td class="c-def">Sie</td><td class="c-indef">Sie</td><td class="c-adj1">Ihnen</td><td class="c-adj3">Ihrer</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<!-- POS VIEW -->
+<div id="view-pos" class="view">
+  <section class="case-block">
+    <h2 class="case-title">POSSESSIVE PRONOUNS</h2>
+    <div class="table-card">
+      <table class="pos-table">
+        <thead>
+          <tr><th></th><th>ich</th><th>du</th><th>er/es</th><th>sie</th><th>wir</th><th>ihr</th><th>sie/Sie</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="row-label">NOM m/n</td><td class="c-def">mein</td><td class="c-def">dein</td><td class="c-def">sein</td><td class="c-def">ihr</td><td class="c-def">unser</td><td class="c-def">euer</td><td class="c-def">ihr/Ihr</td></tr>
+          <tr><td class="row-label">NOM f/pl</td><td class="c-def">meine</td><td class="c-def">deine</td><td class="c-def">seine</td><td class="c-def">ihre</td><td class="c-def">unsere</td><td class="c-def">eure</td><td class="c-def">ihre/Ihre</td></tr>
+          <tr><td class="row-label">AKK m</td><td class="c-indef">meinen</td><td class="c-indef">deinen</td><td class="c-indef">seinen</td><td class="c-indef">ihren</td><td class="c-indef">unseren</td><td class="c-indef">euren</td><td class="c-indef">ihren/Ihren</td></tr>
+          <tr><td class="row-label">AKK n</td><td class="c-indef">mein</td><td class="c-indef">dein</td><td class="c-indef">sein</td><td class="c-indef">ihr</td><td class="c-indef">unser</td><td class="c-indef">euer</td><td class="c-indef">ihr/Ihr</td></tr>
+          <tr><td class="row-label">AKK f/pl</td><td class="c-indef">meine</td><td class="c-indef">deine</td><td class="c-indef">seine</td><td class="c-indef">ihre</td><td class="c-indef">unsere</td><td class="c-indef">eure</td><td class="c-indef">ihre/Ihre</td></tr>
+          <tr><td class="row-label">DAT m/n</td><td class="c-adj1">meinem</td><td class="c-adj1">deinem</td><td class="c-adj1">seinem</td><td class="c-adj1">ihrem</td><td class="c-adj1">unserem</td><td class="c-adj1">eurem</td><td class="c-adj1">ihrem/Ihrem</td></tr>
+          <tr><td class="row-label">DAT f</td><td class="c-adj1">meiner</td><td class="c-adj1">deiner</td><td class="c-adj1">seiner</td><td class="c-adj1">ihrer</td><td class="c-adj1">unserer</td><td class="c-adj1">eurer</td><td class="c-adj1">ihrer/Ihrer</td></tr>
+          <tr><td class="row-label">DAT pl</td><td class="c-adj1">meinen</td><td class="c-adj1">deinen</td><td class="c-adj1">seinen</td><td class="c-adj1">ihren</td><td class="c-adj1">unseren</td><td class="c-adj1">euren</td><td class="c-adj1">ihren/Ihren</td></tr>
+          <tr><td class="row-label">GEN m/n</td><td class="c-adj3">meines</td><td class="c-adj3">deines</td><td class="c-adj3">seines</td><td class="c-adj3">ihres</td><td class="c-adj3">unseres</td><td class="c-adj3">eures</td><td class="c-adj3">ihres/Ihres</td></tr>
+          <tr><td class="row-label">GEN f/pl</td><td class="c-adj3">meiner</td><td class="c-adj3">deiner</td><td class="c-adj3">seiner</td><td class="c-adj3">ihrer</td><td class="c-adj3">unserer</td><td class="c-adj3">eurer</td><td class="c-adj3">ihrer/Ihrer</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<!-- REF VIEW -->
+<div id="view-ref" class="view">
+  <section class="case-block">
+    <h2 class="case-title">REFLEXIVE PRONOUNS</h2>
+    <div class="table-card">
+      <table class="wide-label">
+        <thead>
+          <tr><th></th><th class="h-indef">AKK</th><th class="h-adj1">DAT</th></tr>
+        </thead>
+        <tbody>
+          <tr class="ref-diff"><td class="row-label">ich</td><td class="c-indef">mich</td><td class="c-adj1">mir</td></tr>
+          <tr class="ref-diff"><td class="row-label">du</td><td class="c-indef">dich</td><td class="c-adj1">dir</td></tr>
+          <tr><td class="row-label">er/sie/es</td><td class="c-indef">sich</td><td class="c-adj1">sich</td></tr>
+          <tr><td class="row-label">wir</td><td class="c-indef">uns</td><td class="c-adj1">uns</td></tr>
+          <tr><td class="row-label">ihr</td><td class="c-indef">euch</td><td class="c-adj1">euch</td></tr>
+          <tr><td class="row-label">sie/Sie</td><td class="c-indef">sich</td><td class="c-adj1">sich</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
+
+<!-- TEST VIEW -->
+<div id="view-test" class="view">
+  <div class="test-wrap">
+    <div class="test-bar">
+      <span id="testCase">NOM</span>
+      <span class="tag" id="testSit">Def</span>
+      <span id="testScore">0 ja</span>
+    </div>
+
+    <div class="test-prompt" id="testPrompt" aria-live="polite"></div>
+
+    <div class="wheel-slot">
+      <div class="wheel-viewport">
+        <div class="wheel-highlight"></div>
+        <div class="wheel-scroller" id="testScroller" aria-label="Endings wheel"></div>
+      </div>
+    </div>
+
+    <button type="button" class="submit-btn" id="testSubmit">Submit</button>
+
+    <div class="verdict-box" id="testVerdict" role="status" aria-live="assertive">—</div>
+
+    <button type="button" class="next-btn" id="testNext" disabled>Next</button>
+  </div>
+</div>
+
+</main>
+
+<script>
+(function () {
+  var VALID_VIEWS = ['home', 'pers', 'pos', 'ref', 'test'];
+  var SUB_TABS = ['pers', 'pos', 'ref', 'test'];
+  var navContainer = document.getElementById('navContainer');
+
+  function renderNav(currentView) {
+    navContainer.innerHTML = '';
+
+    if (currentView !== 'home') {
+      var homeBtn = document.createElement('button');
+      homeBtn.type = 'button';
+      homeBtn.className = 'nav-btn home-return';
+      homeBtn.textContent = 'return to home';
+      homeBtn.addEventListener('click', function () {
+        showView('home');
+      });
+      navContainer.appendChild(homeBtn);
+    }
+
+    SUB_TABS.forEach(function (tab) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'nav-btn' + (currentView === tab ? ' active' : '');
+      btn.textContent = tab === 'test' ? 'Test' : tab;
+      btn.addEventListener('click', function () {
+        showView(tab);
+      });
+      navContainer.appendChild(btn);
+    });
+  }
+
+  function showView(viewName) {
+    if (VALID_VIEWS.indexOf(viewName) === -1) {
+      viewName = 'home';
+    }
+
+    VALID_VIEWS.forEach(function (v) {
+      var el = document.getElementById('view-' + v);
+      if (el) {
+        if (v === viewName) {
+          el.classList.add('active');
+        } else {
+          el.classList.remove('active');
+        }
+      }
+    });
+
+    renderNav(viewName);
+    window.scrollTo(0, 0);
+
+    if (viewName === 'test') {
+      syncWheel();
+    }
+  }
+
+  /* Minimal nouns (M, F, N singular & plural) */
+  var NOUNS = [
+    { w: 'Hund',   g: 'M'  },
+    { w: 'Katze',  g: 'F'  },
+    { w: 'Buch',   g: 'N'  },
+    { w: 'Hunde',  g: 'Pl' },
+    { w: 'Katzen', g: 'Pl' },
+    { w: 'Bücher', g: 'Pl' }
+  ];
+
+  var DEF_ART = {
+    NOM: { M: 'der', F: 'die', N: 'das', Pl: 'die' },
+    AKK: { M: 'den', F: 'die', N: 'das', Pl: 'die' },
+    DAT: { M: 'dem', F: 'der', N: 'dem', Pl: 'den' },
+    GEN: { M: 'des', F: 'der', N: 'des', Pl: 'der' }
+  };
+
+  var INDEF_ART = {
+    NOM: { M: 'ein',   F: 'eine',  N: 'ein',   Pl: 'meine'  },
+    AKK: { M: 'einen', F: 'eine',  N: 'ein',   Pl: 'meine'  },
+    DAT: { M: 'einem', F: 'einer', N: 'einem', Pl: 'meinen' },
+    GEN: { M: 'eines', F: 'einer', N: 'eines', Pl: 'meiner' }
+  };
+
+  var ADJ_I = {
+    NOM: { M: 'große',  F: 'große',  N: 'große',  Pl: 'großen' },
+    AKK: { M: 'großen', F: 'große',  N: 'große',  Pl: 'großen' },
+    DAT: { M: 'großen', F: 'großen', N: 'großen', Pl: 'großen' },
+    GEN: { M: 'großen', F: 'großen', N: 'großen', Pl: 'großen' }
+  };
+
+  var ADJ_II = {
+    NOM: { M: 'großer', F: 'große',  N: 'großes', Pl: 'großen' },
+    AKK: { M: 'großen', F: 'große',  N: 'großes', Pl: 'großen' },
+    DAT: { M: 'großen', F: 'großen', N: 'großen', Pl: 'großen' },
+    GEN: { M: 'großen', F: 'großen', N: 'großen', Pl: 'großen' }
+  };
+
+  var ADJ_III = {
+    NOM: { M: 'großer', F: 'große',  N: 'großes', Pl: 'große'  },
+    AKK: { M: 'großen', F: 'große',  N: 'großes', Pl: 'große'  },
+    DAT: { M: 'großem', F: 'großer', N: 'großem', Pl: 'großer' },
+    GEN: { M: 'großen', F: 'großer', N: 'großen', Pl: 'großer' }
+  };
+
+  var CASES = ['NOM', 'AKK', 'DAT', 'GEN'];
+  var KINDS = ['Def', 'Indef', 'Adj I', 'Adj II', 'Adj III'];
+
+  var ITEM_HEIGHT = 36;
+  var scroller = document.getElementById('testScroller');
+  var promptEl = document.getElementById('testPrompt');
+  var submitBtn = document.getElementById('testSubmit');
+  var verdictEl = document.getElementById('testVerdict');
+  var nextBtn = document.getElementById('testNext');
+  var caseEl = document.getElementById('testCase');
+  var sitEl = document.getElementById('testSit');
+  var scoreEl = document.getElementById('testScore');
+
+  var currentQ = null;
+  var choices = [];
+  var selectedIdx = 0;
+  var solvedCount = 0;
+  var countedThisQ = false;
+
+  function pick(arr) {
+    return arr[Math.floor(Math.random() * arr.length)];
+  }
+
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i];
+      a[i] = a[j];
+      a[j] = t;
+    }
+    return a;
+  }
+
+  function unique(arr) {
+    var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      if (out.indexOf(arr[i]) === -1) out.push(arr[i]);
+    }
+    return out;
+  }
+
+  function renderPrompt() {
+    if (!currentQ) return;
+    var word = choices[selectedIdx] || '___';
+    var slotted = '<span class="test-slot">' + word + '</span>';
+    promptEl.innerHTML = currentQ.template.replace('{{SLOT}}', slotted);
+  }
+
+  function resetVerdict() {
+    verdictEl.className = 'verdict-box';
+    verdictEl.textContent = '—';
+    nextBtn.disabled = true;
+  }
+
+  function buildQuestion() {
+    var c = pick(CASES);
+    var k = pick(KINDS);
+    var noun = pick(NOUNS);
+    var g = noun.g;
+
+    var answer = '';
+    var pool = [];
+    var template = '';
+
+    if (k === 'Def') {
+      answer = DEF_ART[c][g];
+      pool = ['der', 'die', 'das', 'den', 'dem', 'des'];
+      var defAdj = (g === 'Pl') ? 'großen' : 'große';
+      template = '{{SLOT}} ' + defAdj + ' ' + noun.w;
+    } else if (k === 'Indef') {
+      answer = INDEF_ART[c][g];
+      pool = ['ein', 'eine', 'einen', 'einem', 'eines', 'einer', 'meine', 'meinen', 'meiner'];
+      var indefAdj = (g === 'Pl') ? 'großen' : 'große';
+      template = '{{SLOT}} ' + indefAdj + ' ' + noun.w;
+    } else if (k === 'Adj I') {
+      answer = ADJ_I[c][g];
+      pool = ['große', 'großen', 'großer', 'großes'];
+      template = DEF_ART[c][g] + ' {{SLOT}} ' + noun.w;
+    } else if (k === 'Adj II') {
+      answer = ADJ_II[c][g];
+      pool = ['große', 'großen', 'großer', 'großes'];
+      template = INDEF_ART[c][g] + ' {{SLOT}} ' + noun.w;
+    } else {
+      answer = ADJ_III[c][g];
+      pool = ['große', 'großen', 'großer', 'großes', 'großem'];
+      template = '{{SLOT}} ' + noun.w;
+    }
+
+    var poolClean = unique(pool);
+    if (poolClean.indexOf(answer) === -1) poolClean.push(answer);
+    var distractors = shuffle(poolClean.filter(function (x) { return x !== answer; })).slice(0, 5);
+    choices = shuffle([answer].concat(distractors)).slice(0, 6);
+    if (choices.indexOf(answer) === -1) choices[0] = answer;
+
+    currentQ = { answer: answer, template: template };
+    countedThisQ = false;
+
+    caseEl.textContent = c;
+    sitEl.textContent = k;
+
+    resetVerdict();
+    renderWheel();
+    renderPrompt();
+  }
+
+  function renderWheel() {
+    scroller.innerHTML = '';
+    selectedIdx = 0;
+
+    choices.forEach(function (word, idx) {
+      var item = document.createElement('div');
+      item.className = 'wheel-item' + (idx === 0 ? ' selected' : '');
+      item.textContent = word;
+      item.addEventListener('click', function () {
+        selectChoice(idx, true);
+      });
+      scroller.appendChild(item);
+    });
+
+    scroller.scrollTop = 0;
+  }
+
+  function syncWheel() {
+    if (scroller) scroller.scrollTop = selectedIdx * ITEM_HEIGHT;
+  }
+
+  function selectChoice(idx, shouldScroll) {
+    if (idx < 0 || idx >= choices.length) return;
+    selectedIdx = idx;
+
+    var items = scroller.querySelectorAll('.wheel-item');
+    for (var i = 0; i < items.length; i++) {
+      if (i === idx) items[i].classList.add('selected');
+      else items[i].classList.remove('selected');
+    }
+
+    if (shouldScroll) {
+      scroller.scrollTo({ top: idx * ITEM_HEIGHT, behavior: 'smooth' });
+    }
+
+    renderPrompt();
+    resetVerdict();
+  }
+
+  scroller.addEventListener('scroll', function () {
+    var raw = Math.round(scroller.scrollTop / ITEM_HEIGHT);
+    var clamped = Math.max(0, Math.min(choices.length - 1, raw));
+    if (clamped !== selectedIdx) {
+      selectChoice(clamped, false);
+    }
+  }, { passive: true });
+
+  submitBtn.addEventListener('click', function () {
+    if (!currentQ) return;
+    var word = choices[selectedIdx];
+    if (word === currentQ.answer) {
+      verdictEl.className = 'verdict-box ja';
+      verdictEl.textContent = 'Ja';
+      if (!countedThisQ) {
+        countedThisQ = true;
+        solvedCount += 1;
+        scoreEl.textContent = solvedCount + ' ja';
+      }
+      nextBtn.disabled = false;
+    } else {
+      verdictEl.className = 'verdict-box nein';
+      verdictEl.textContent = 'Nein';
+      nextBtn.disabled = true;
+    }
+  });
+
+  nextBtn.addEventListener('click', function () {
+    if (nextBtn.disabled) return;
+    buildQuestion();
+  });
+
+  window.addEventListener('DOMContentLoaded', function () {
+    buildQuestion();
+    showView('home');
+  });
+})();
+</script>
+</body>
+</html>
